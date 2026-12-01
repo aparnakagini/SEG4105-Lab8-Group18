@@ -1,0 +1,11 @@
+.DS_Store
+.git
+.gitignore
+docs
+README.md
+.env
+.venv
+node_modules
+__pycache__
+build
+*.log
